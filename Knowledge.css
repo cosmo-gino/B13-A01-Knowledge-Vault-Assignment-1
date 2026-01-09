@@ -186,7 +186,29 @@ opacity: 0.8;
         height: 40px;
 
       }
+
+      #Second-Brain-Section{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+         padding: 120px;
+        gap: 60px;
+        
+      }
  
+      .SBS-image img{
+        width: 600px;
+        height: 600px;
+        border-radius: 12px;
+      }
+      /* Early-Access-Section */
+      #Early-Access-Section{
+        text-align: center;
+        padding: 0 120px 120px 120px;
+        border-radius: 12px;
+         background: #F7F6F2;
+
+      }
 
 
 
